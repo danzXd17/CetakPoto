@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Price List Cetak Foto</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f8f6f3;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0px 10px 20px rgba(0,0,0,0.1);
+      text-align: center;
+      max-width: 400px;
+      width: 90%;
+      position: relative;
+    }
+
+    .card h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #c38a2d;
+      margin-bottom: 20px;
+    }
+
+    .price-list {
+      text-align: left;
+      margin-bottom: 25px;
+    }
+
+    .price-list p {
+      display: flex;
+      justify-content: space-between;
+      font-size: 1rem;
+      padding: 8px 0;
+      border-bottom: 1px dashed #ddd;
+    }
+
+    .price-list p span {
+      font-weight: 600;
+      color: #333;
+    }
+
+    .contact {
+      font-size: 0.9rem;
+      margin-top: 15px;
+      color: #444;
+    }
+
+    .highlight {
+      font-weight: 600;
+      color: #000;
+    }
+
+    /* Tombol WhatsApp */
+    .btn-whatsapp {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 20px;
+      background: #25D366;
+      color: #fff;
+      font-size: 1rem;
+      font-weight: 600;
+      border-radius: 30px;
+      text-decoration: none;
+      box-shadow: 0px 5px 12px rgba(0,0,0,0.15);
+      transition: 0.3s ease;
+    }
+
+    .btn-whatsapp:hover {
+      background: #20b858;
+      transform: scale(1.05);
+    }
+
+    /* Dekorasi kecil */
+    .star {
+      position: absolute;
+      font-size: 20px;
+      color: #c38a2d;
+    }
+    .star.top-left {
+      top: 10px;
+      left: 10px;
+    }
+    .star.top-right {
+      top: 10px;
+      right: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="star top-left">★</div>
+    <div class="star top-right">★</div>
+    <h1>Price List</h1>
+
+    <div class="price-list">
+      <p><span>25 foto</span> <span>15rb</span></p>
+      <p><span>50 foto</span> <span>25rb</span></p>
+      <p><span>70 foto</span> <span>35rb</span></p>
+      <p><span>100 foto</span> <span>45rb</span></p>
+      <p><span>150 foto</span> <span>55rb</span></p>
+    </div>
+
+    <div class="contact">
+      <p><span class="highlight">ORDER NOW</span></p>
+      <p>📱 +62 838-9596-5466</p>
+      <p>cetak foto ukuran 2R</p>
+    </div>
+
+    <a href="https://wa.me/6283895965466" target="_blank" class="btn-whatsapp">
+      📩 Pesan via WhatsApp
+    </a>
+  </div>
+
+</body>
+</html>
